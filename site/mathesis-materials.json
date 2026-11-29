@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "mukherjee-ray-ordered-connected-forcing-crossing",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/mukherjee-ray-ordered-connected-forcing-crossing",
-  "site_url": "https://papers.trureturing.org/mukherjee-ray-ordered-connected-forcing-crossing/",
   "doi": "10.5281/zenodo.24477547",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/mukherjee-ray-ordered-connected-forcing-crossing",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/mukherjee-ray-ordered-connected-forcing-crossing/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "mukherjee-ray-ordered-connected-forcing-crossing"
 }
